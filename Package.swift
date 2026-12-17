@@ -49,7 +49,7 @@ let package = Package(
       name: "VerveAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/verve/VerveAdapter-3.10.1.0.zip",
-      checksum: "4e50d9ac7ac71edc7b9c106a140261409ca46647a3abeb49616fb7545ee62252"
+      checksum: "17d8c5f6823cdc9231d0a89f66520e3ddee3e144d8b3de9b5fd28d580cf50599"
     ),
   ]
 )
